@@ -1,0 +1,926 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#111712" />
+    <meta
+      name="description"
+      content="Muhammad Ahmed — web developer portfolio featuring Spice & Savor and Wanderly."
+    />
+    <title>Muhammad Ahmed | Web Developer</title>
+
+    <!-- Bootstrap 5.3.9: responsive grid, navbar, carousel, cards, modal and progress bars -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script
+      src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"
+      integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js"
+      integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF"
+      crossorigin="anonymous"
+    ></script>
+    <!-- jQuery powers the page interactions. Bootstrap bundle powers navbar, carousel and modal. -->
+    <script src="https://code.jquery.com/jquery-3.8.0.min.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IE0B0hGzo9y5Bp9mYanr8Bu"
+      crossorigin="anonymous"
+    ></script>
+    <script src="app.js"></script>
+    <script src="jquery.js"></script>
+  </head>
+
+  <body>
+    <nav
+      class="navbar navbar-expand-lg site-nav sticky-top"
+      aria-label="Main navigation"
+    >
+      <div class="container">
+        <a class="navbar-brand brand" href="#home"
+          ><span class="brand-mark">MA</span> Muhammad Ahmed<span
+            class="brand-period"
+            >.</span
+          ></a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#skills">Skills</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#blog">Blog</a></li>
+            <li class="nav-item ms-lg-2">
+              <a class="btn btn-sm btn-lime nav-cta" href="#contact"
+                >Contact <span>↗</span></a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <section id="home" class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">
+              <span class="availability-dot"></span> WEB DEVELOPER · OPEN TO
+              PROJECTS
+            </p>
+            <h1 class="welcome">
+              Hello, I’m<br /><span>Muhammad Ahmed.</span>
+            </h1>
+            <p class="hero-description">
+              I build clear, responsive websites for people with ideas worth
+              sharing.
+            </p>
+            <div class="d-flex flex-wrap gap-3 align-items-center mt-4">
+              <a class="btn btn-lime btn-lg" href="#projects"
+                >Explore my projects <span>↘</span></a
+              >
+              <a class="hero-secondary" href="#about"
+                >A little about me <span>↓</span></a
+              >
+            </div>
+            <div class="hero-bottomline">
+              <span>HTML · CSS · JAVASCRIPT</span
+              ><span>BASED ON THE WEB, BUILT WITH CARE</span>
+            </div>
+          </div>
+          <div
+            class="hero-visual"
+            aria-label="Code editor showing the two portfolio projects"
+          >
+            <div class="code-window">
+              <div class="code-window-top">
+                <span class="traffic-lights"><i></i><i></i><i></i></span
+                ><span>projects.js</span><span class="window-menu">•••</span>
+              </div>
+              <div class="code-lines" aria-hidden="true">
+                <div>
+                  <small>01</small><code><b>const</b> projects = [</code>
+                </div>
+                <div class="code-highlight">
+                  <small>02</small
+                  ><code>&nbsp; <em>"Spice &amp; Savor"</em>,</code>
+                </div>
+                <div>
+                  <small>03</small><code>&nbsp; <em>"Wanderly"</em></code>
+                </div>
+                <div><small>04</small><code>];</code></div>
+                <div class="code-gap"><small>05</small><code></code></div>
+                <div>
+                  <small>06</small
+                  ><code><b>function</b> makeSomethingUseful() {</code>
+                </div>
+                <div>
+                  <small>07</small
+                  ><code
+                    >&nbsp; return <i>"good work, made carefully"</i>;</code
+                  >
+                </div>
+                <div><small>08</small><code>}</code></div>
+              </div>
+              <div class="code-window-bottom">
+                <span><i></i> ALL SYSTEMS READY</span><span>JS</span>
+              </div>
+            </div>
+            <div class="floating-label label-one">
+              <span>01</span> RESTAURANT WEBSITE
+            </div>
+            <div class="floating-label label-two">
+              <span>02</span> TRAVEL WEBSITE
+            </div>
+            <span class="hero-star">✳</span>
+          </div>
+        </div>
+        <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+      </section>
+
+      <section id="about" class="section-padding about-section">
+        <div class="container">
+          <div class="row g-5 align-items-start">
+            <div class="col-lg-5">
+              <p class="eyebrow">01 / ABOUT</p>
+              <h2 class="section-title">
+                Good websites<br />start with <em>people.</em>
+              </h2>
+            </div>
+            <div class="col-lg-6 offset-lg-1 about-copy">
+              <p class="about-lead">
+                I’m Muhammad Ahmed, a web developer who enjoys turning ideas
+                into useful online experiences.
+              </p>
+              <p class="body-copy">
+                I work with HTML, CSS and JavaScript to build responsive
+                websites. My portfolio features two projects: Spice &amp; Savor,
+                a restaurant website, and Wanderly, a travel website.
+              </p>
+              <button
+                class="btn btn-link about-toggle p-0"
+                type="button"
+                aria-expanded="false"
+                aria-controls="aboutMore"
+              >
+                Read a little more <span>＋</span>
+              </button>
+              <div id="aboutMore" class="about-more">
+                <p class="body-copy mb-0">
+                  I focus on clear layouts, readable content and simple
+                  interactions. I like learning through real projects and making
+                  sure the experience works well on phones as well as larger
+                  screens.
+                </p>
+                <div class="about-stats">
+                  <div><strong>02</strong><span>FEATURED PROJECTS</span></div>
+                  <div><strong>03</strong><span>CORE WEB TOOLS</span></div>
+                  <div><strong>01</strong><span>GOAL: USEFUL WORK</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            id="workCarousel"
+            class="carousel slide work-carousel"
+            data-bs-ride="carousel"
+            aria-label="How I approach web projects"
+          >
+            <div class="carousel-indicators">
+              <button
+                type="button"
+                data-bs-target="#workCarousel"
+                data-bs-slide-to="0"
+                class="active"
+                aria-current="true"
+                aria-label="Plan"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#workCarousel"
+                data-bs-slide-to="1"
+                aria-label="Build"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#workCarousel"
+                data-bs-slide-to="2"
+                aria-label="Refine"
+              ></button>
+            </div>
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <div class="carousel-panel panel-plan">
+                  <span>01 / PLAN</span
+                  ><strong
+                    >Understand the idea.<br />Keep the goal clear.</strong
+                  ><i>◎</i>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <div class="carousel-panel panel-build">
+                  <span>02 / BUILD</span
+                  ><strong
+                    >Write thoughtful code.<br />Make it work
+                    everywhere.</strong
+                  ><i>&lt;/&gt;</i>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <div class="carousel-panel panel-refine">
+                  <span>03 / REFINE</span
+                  ><strong
+                    >Check every detail.<br />Make the next step easy.</strong
+                  ><i>✳</i>
+                </div>
+              </div>
+            </div>
+            <button
+              class="carousel-control-prev"
+              type="button"
+              data-bs-target="#workCarousel"
+              data-bs-slide="prev"
+              aria-label="Previous slide"
+            >
+              <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button
+              class="carousel-control-next"
+              type="button"
+              data-bs-target="#workCarousel"
+              data-bs-slide="next"
+              aria-label="Next slide"
+            >
+              <span class="carousel-control-next-icon"></span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section-padding projects-section">
+        <div class="container">
+          <div class="row align-items-end g-3 section-heading-row">
+            <div class="col-md-8">
+              <p class="eyebrow">02 / SELECTED PROJECTS</p>
+              <h2 class="section-title">Made to be <em>useful.</em></h2>
+            </div>
+            <p class="col-md-4 body-copy mb-md-2">
+              Two website projects, each designed around a different kind of
+              visitor.
+            </p>
+          </div>
+          <div
+            class="project-filters btn-group mt-4"
+            role="group"
+            aria-label="Filter projects"
+          >
+            <button
+              type="button"
+              class="btn filter-btn active"
+              data-filter="all"
+            >
+              All projects <span>02</span>
+            </button>
+            <button type="button" class="btn filter-btn" data-filter="business">
+              Restaurant
+            </button>
+            <button type="button" class="btn filter-btn" data-filter="travel">
+              Travel
+            </button>
+          </div>
+          <div class="row g-4 mt-1" id="projectGrid">
+            <article class="col-md-6 project-item" data-category="business">
+              <div class="card project-card h-100">
+                <a
+                  class="project-preview preview-spice"
+                  href="projects/spice/home.html"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="Open Spice and Savor website"
+                >
+                  <div class="mock-browser">
+                    <div class="mock-browser-bar">
+                      <i></i><i></i><i></i><span>spice &amp; savor</span>
+                    </div>
+                    <div class="mock-spice">
+                      <span>FRESH · WARM · LOCAL</span
+                      ><strong>Good food.<br />Good company.</strong
+                      ><b class="mock-dish"></b
+                      ><small>EXPLORE THE MENU ↗</small>
+                    </div>
+                  </div>
+                  <span class="preview-open">OPEN WEBSITE ↗</span>
+                </a>
+                <div class="card-body project-body">
+                  <div class="d-flex justify-content-between align-items-start">
+                    <div>
+                      <p class="project-category">RESTAURANT · WEBSITE</p>
+                      <h3 class="card-title">Spice &amp; Savor</h3>
+                    </div>
+                    <span class="project-number">01</span>
+                  </div>
+                  <p class="card-text">
+                    A welcoming restaurant website with menu, contact, ordering
+                    and account pages.
+                  </p>
+                  <div class="tech-tags">
+                    <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                  </div>
+                  <div class="project-actions">
+                    <a
+                      class="btn btn-lime"
+                      href="projects/spice/home.html"
+                      target="_blank"
+                      rel="noopener"
+                      >Open project <span>↗</span></a
+                    ><button
+                      class="btn btn-detail"
+                      type="button"
+                      data-bs-toggle="modal"
+                      data-bs-target="#projectModal"
+                      data-title="Spice &amp; Savor"
+                      data-description="A restaurant website with a warm home page and dedicated menu, contact, order, login and sign-up pages. Built with HTML, CSS and JavaScript."
+                    >
+                      Details
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <article class="col-md-6 project-item" data-category="travel">
+              <div class="card project-card h-100">
+                <a
+                  class="project-preview preview-wanderly"
+                  href="projects/wanderly/home.html"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="Open Wanderly website"
+                >
+                  <div class="mock-browser">
+                    <div class="mock-browser-bar">
+                      <i></i><i></i><i></i><span>wanderly</span>
+                    </div>
+                    <div class="mock-wanderly">
+                      <span>FIND YOUR SOMEWHERE</span
+                      ><strong>Go where you<br />feel most alive.</strong
+                      ><b class="mock-mountain mountain-a"></b
+                      ><b class="mock-mountain mountain-b"></b
+                      ><small>EXPLORE DESTINATIONS ↗</small>
+                    </div>
+                  </div>
+                  <span class="preview-open">OPEN WEBSITE ↗</span>
+                </a>
+                <div class="card-body project-body">
+                  <div class="d-flex justify-content-between align-items-start">
+                    <div>
+                      <p class="project-category">TRAVEL · WEBSITE</p>
+                      <h3 class="card-title">Wanderly</h3>
+                    </div>
+                    <span class="project-number">02</span>
+                  </div>
+                  <p class="card-text">
+                    A travel website for discovering destinations, exploring
+                    packages and planning a trip.
+                  </p>
+                  <div class="tech-tags">
+                    <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                  </div>
+                  <div class="project-actions">
+                    <a
+                      class="btn btn-lime"
+                      href="projects/wanderly/home.html"
+                      target="_blank"
+                      rel="noopener"
+                      >Open project <span>↗</span></a
+                    ><button
+                      class="btn btn-detail"
+                      type="button"
+                      data-bs-toggle="modal"
+                      data-bs-target="#projectModal"
+                      data-title="Wanderly"
+                      data-description="A travel website with home, destination, package, contact, login and sign-up pages. Built with HTML, CSS and JavaScript."
+                    >
+                      Details
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section-padding skills-section">
+        <div class="container">
+          <div class="row g-5 align-items-center">
+            <div class="col-lg-6">
+              <p class="eyebrow">03 / SKILLS</p>
+              <h2 class="section-title">
+                Solid basics.<br /><em>Always improving.</em>
+              </h2>
+              <p class="skills-intro">
+                A snapshot of the web and collaboration skills I use across my
+                projects.
+              </p>
+              <div class="skills-list">
+                <div class="skill-line" data-skill="HTML & CSS" data-value="90">
+                  <div class="skill-label">
+                    <span>HTML &amp; CSS</span><span>90%</span>
+                  </div>
+                  <div
+                    class="progress"
+                    role="progressbar"
+                    aria-label="HTML and CSS"
+                    aria-valuenow="90"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                  >
+                    <div
+                      class="progress-bar"
+                      style="width: 0"
+                      data-width="90%"
+                    ></div>
+                  </div>
+                </div>
+                <div class="skill-line" data-skill="JavaScript" data-value="78">
+                  <div class="skill-label">
+                    <span>JavaScript</span><span>78%</span>
+                  </div>
+                  <div
+                    class="progress"
+                    role="progressbar"
+                    aria-label="JavaScript"
+                    aria-valuenow="78"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                  >
+                    <div
+                      class="progress-bar"
+                      style="width: 0"
+                      data-width="78%"
+                    ></div>
+                  </div>
+                </div>
+                <div
+                  class="skill-line"
+                  data-skill="Responsive design"
+                  data-value="86"
+                >
+                  <div class="skill-label">
+                    <span>Responsive design</span><span>86%</span>
+                  </div>
+                  <div
+                    class="progress"
+                    role="progressbar"
+                    aria-label="Responsive design"
+                    aria-valuenow="86"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                  >
+                    <div
+                      class="progress-bar"
+                      style="width: 0"
+                      data-width="86%"
+                    ></div>
+                  </div>
+                </div>
+                <div
+                  class="skill-line"
+                  data-skill="Communication"
+                  data-value="82"
+                >
+                  <div class="skill-label">
+                    <span>Communication</span><span>82%</span>
+                  </div>
+                  <div
+                    class="progress"
+                    role="progressbar"
+                    aria-label="Communication"
+                    aria-valuenow="82"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                  >
+                    <div
+                      class="progress-bar"
+                      style="width: 0"
+                      data-width="82%"
+                    ></div>
+                  </div>
+                </div>
+                <div
+                  class="skill-line"
+                  data-skill="Project planning"
+                  data-value="76"
+                >
+                  <div class="skill-label">
+                    <span>Project planning</span><span>76%</span>
+                  </div>
+                  <div
+                    class="progress"
+                    role="progressbar"
+                    aria-label="Project planning"
+                    aria-valuenow="76"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                  >
+                    <div
+                      class="progress-bar"
+                      style="width: 0"
+                      data-width="76%"
+                    ></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="radar-card">
+                <div class="radar-heading">
+                  <span>SKILL OVERVIEW</span
+                  ><span class="radar-hint">HOVER A SKILL TO UPDATE</span>
+                </div>
+                <div class="radar-wrap">
+                  <svg
+                    viewBox="0 0 360 330"
+                    role="img"
+                    aria-label="Interactive skills radar chart"
+                  >
+                    <polygon
+                      class="radar-grid"
+                      points="180,35 310,125 260,275 100,275 50,125"
+                    ></polygon>
+                    <polygon
+                      class="radar-grid"
+                      points="180,85 258,139 228,229 132,229 102,139"
+                    ></polygon>
+                    <polygon
+                      class="radar-grid"
+                      points="180,135 206,153 196,183 164,183 154,153"
+                    ></polygon>
+                    <line x1="180" y1="35" x2="180" y2="275"></line>
+                    <line x1="310" y1="125" x2="100" y2="275"></line>
+                    <line x1="50" y1="125" x2="260" y2="275"></line>
+                    <polygon
+                      id="radarShape"
+                      class="radar-shape"
+                      points="180,58 275,150 240,250 120,255 80,145"
+                    ></polygon></svg
+                  ><span class="radar-label radar-top">HTML &amp; CSS</span
+                  ><span class="radar-label radar-right">JAVASCRIPT</span
+                  ><span class="radar-label radar-bottom-right">RESPONSIVE</span
+                  ><span class="radar-label radar-bottom-left">PLANNING</span
+                  ><span class="radar-label radar-left">PEOPLE</span>
+                </div>
+                <div class="radar-footer">
+                  <span>TECHNICAL</span><span>CREATIVE</span
+                  ><span>COLLABORATIVE</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="blog" class="section-padding blog-section">
+        <div class="container">
+          <div class="row align-items-end g-3 section-heading-row">
+            <div class="col-md-8">
+              <p class="eyebrow">04 / BLOG</p>
+              <h2 class="section-title">Notes from the <em>build.</em></h2>
+            </div>
+            <p class="col-md-4 body-copy mb-md-2">
+              Short reads about web design, development and project work.
+            </p>
+          </div>
+          <div class="row g-4 mt-2" id="blogGrid">
+            <article class="col-md-6 col-lg-4 blog-item">
+              <div class="blog-art blog-art-one">
+                <span>01 / DESIGN</span><b>Clear is<br />kind.</b><i>✳</i>
+              </div>
+              <p class="blog-meta">DESIGN THINKING <span>4 MIN</span></p>
+              <h3>Why clarity matters on a small business website</h3>
+              <p class="body-copy">
+                Good structure helps visitors find the information they came
+                for, without unnecessary effort.
+              </p>
+              <button
+                class="blog-read"
+                data-title="Why clarity matters on a small business website"
+                data-text="A clear website respects the visitor’s time. Start with the questions people need answered, give those answers a strong place on the page, and make the next action easy to spot."
+              >
+                Read note <span>↗</span>
+              </button>
+            </article>
+            <article class="col-md-6 col-lg-4 blog-item">
+              <div class="blog-art blog-art-two">
+                <span>02 / FRONT-END</span
+                ><b>Small screen.<br />Full experience.</b><i>↗</i>
+              </div>
+              <p class="blog-meta">RESPONSIVE DESIGN <span>3 MIN</span></p>
+              <h3>Starting with the mobile layout</h3>
+              <p class="body-copy">
+                Planning for a small screen encourages focused content and
+                simple navigation.
+              </p>
+              <button
+                class="blog-read"
+                data-title="Starting with the mobile layout"
+                data-text="A mobile-first layout asks what matters most when space is limited. Once the content and actions feel clear there, larger screens can add breathing room without changing the purpose of the page."
+              >
+                Read note <span>↗</span>
+              </button>
+            </article>
+            <article class="col-md-6 col-lg-4 blog-item">
+              <div class="blog-art blog-art-three">
+                <span>03 / PROJECTS</span><b>Build for<br />the visitor.</b
+                ><i>◎</i>
+              </div>
+              <p class="blog-meta">PROJECT NOTES <span>5 MIN</span></p>
+              <h3>Two projects, two different journeys</h3>
+              <p class="body-copy">
+                A restaurant site and a travel site need different content, pace
+                and calls to action.
+              </p>
+              <button
+                class="blog-read"
+                data-title="Two projects, two different journeys"
+                data-text="Spice & Savor is about helping someone explore a restaurant and its menu. Wanderly invites someone to discover destinations and packages. Each project has a different visitor journey, so the layout and language should support that goal."
+              >
+                Read note <span>↗</span>
+              </button>
+            </article>
+            <article class="col-md-6 col-lg-4 blog-item extra-blog">
+              <div class="blog-art blog-art-four">
+                <span>04 / PROCESS</span><b>Sketch.<br />Build. Refine.</b
+                ><i>✎</i>
+              </div>
+              <p class="blog-meta">WORKFLOW <span>3 MIN</span></p>
+              <h3>Small steps make a better build</h3>
+              <p class="body-copy">
+                Breaking a page into manageable steps makes it easier to improve
+                as you go.
+              </p>
+              <button
+                class="blog-read"
+                data-title="Small steps make a better build"
+                data-text="Sketching the structure, building one section at a time, and checking the result on different screens makes a project easier to refine. Small steps help catch issues early."
+              >
+                Read note <span>↗</span>
+              </button>
+            </article>
+            <article class="col-md-6 col-lg-4 blog-item extra-blog">
+              <div class="blog-art blog-art-five">
+                <span>05 / CODE</span><b>Simple code.<br />Easy updates.</b
+                ><i>{ }</i>
+              </div>
+              <p class="blog-meta">DEVELOPMENT <span>4 MIN</span></p>
+              <h3>Keep front-end code easy to revisit</h3>
+              <p class="body-copy">
+                Readable names and consistent structure help make future changes
+                less stressful.
+              </p>
+              <button
+                class="blog-read"
+                data-title="Keep front-end code easy to revisit"
+                data-text="Code is easier to improve when its structure is predictable. Clear names, small functions and consistent formatting help you return to a project and quickly understand how it works."
+              >
+                Read note <span>↗</span>
+              </button>
+            </article>
+            <article class="col-md-6 col-lg-4 blog-item extra-blog">
+              <div class="blog-art blog-art-six">
+                <span>06 / DETAILS</span><b>Make every<br />click count.</b
+                ><i>→</i>
+              </div>
+              <p class="blog-meta">USER EXPERIENCE <span>3 MIN</span></p>
+              <h3>Useful interactions should feel natural</h3>
+              <p class="body-copy">
+                A good interaction gives feedback and helps someone understand
+                what happens next.
+              </p>
+              <button
+                class="blog-read"
+                data-title="Useful interactions should feel natural"
+                data-text="Interactions work best when their purpose is obvious. A filter should show what is selected, a form should explain an error, and a link should make its destination clear."
+              >
+                Read note <span>↗</span>
+              </button>
+            </article>
+          </div>
+          <button id="loadMoreBlog" class="btn btn-outline-dark load-more">
+            Load more notes <span>↓</span>
+          </button>
+        </div>
+      </section>
+
+      <section id="contact" class="section-padding contact-section">
+        <div class="container">
+          <div class="row g-5">
+            <div class="col-lg-5">
+              <p class="eyebrow">05 / CONTACT</p>
+              <h2 class="section-title">
+                Have an idea?<br /><em>Let’s talk.</em>
+              </h2>
+              <p class="body-copy contact-intro">
+                Share a little about what you want to build. I’ll be glad to
+                hear from you.
+              </p>
+              <div class="contact-note">
+                <span class="availability-dot"></span> AVAILABLE FOR REMOTE
+                PROJECTS
+              </div>
+            </div>
+            <div class="col-lg-7">
+              <form id="contactForm" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="contactName" class="form-label">Name</label
+                    ><input
+                      id="contactName"
+                      name="name"
+                      class="form-control"
+                      autocomplete="name"
+                      required
+                    />
+                    <div class="invalid-feedback">Please enter your name.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="contactEmail" class="form-label">Email</label
+                    ><input
+                      id="contactEmail"
+                      name="email"
+                      type="email"
+                      class="form-control"
+                      autocomplete="email"
+                      required
+                    />
+                    <div class="invalid-feedback">
+                      Enter a valid email address.
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="contactPhone" class="form-label"
+                      >Phone <span>(optional)</span></label
+                    ><input
+                      id="contactPhone"
+                      name="phone"
+                      type="tel"
+                      class="form-control"
+                      autocomplete="tel"
+                      placeholder="+92"
+                    />
+                    <div class="invalid-feedback">
+                      Enter a valid phone number.
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="projectType" class="form-label"
+                      >Project type</label
+                    ><select
+                      id="projectType"
+                      name="project"
+                      class="form-select"
+                      required
+                    >
+                      <option value="">Choose one</option>
+                      <option>Small business website</option>
+                      <option>Travel or booking website</option>
+                      <option>Other website</option>
+                    </select>
+                    <div class="invalid-feedback">Choose a project type.</div>
+                  </div>
+                  <div class="col-12">
+                    <label for="budget" class="form-label"
+                      >Budget range <span>(optional)</span></label
+                    ><select id="budget" name="budget" class="form-select">
+                      <option value="">Choose a range</option>
+                      <option>Under $500</option>
+                      <option>$500–$1,500</option>
+                      <option>$1,500+</option>
+                      <option>Let’s discuss</option>
+                    </select>
+                  </div>
+                  <div class="col-12">
+                    <label for="contactMessage" class="form-label"
+                      >Message</label
+                    ><textarea
+                      id="contactMessage"
+                      name="message"
+                      class="form-control"
+                      rows="4"
+                      required
+                    ></textarea>
+                    <div class="invalid-feedback">
+                      Please add a short message.
+                    </div>
+                  </div>
+                  <div class="col-12 d-flex align-items-center flex-wrap gap-3">
+                    <button class="btn btn-lime btn-lg" type="submit">
+                      Send message <span>↗</span>
+                    </button>
+                    <p
+                      id="formStatus"
+                      class="form-status mb-0"
+                      role="status"
+                    ></p>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+          <div class="remote-map" aria-label="Remote work availability">
+            <div class="map-grid"></div>
+            <span class="map-pin">✳</span><strong>REMOTE-FRIENDLY</strong
+            ><small>Working with ideas from anywhere.</small>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a class="navbar-brand brand" href="#home"
+          ><span class="brand-mark">MA</span> Muhammad Ahmed<span
+            class="brand-period"
+            >.</span
+          ></a
+        >
+        <p>Thoughtful websites, made with care.</p>
+        <div class="footer-links">
+          <a href="#projects">PROJECTS</a><a href="#contact">CONTACT</a
+          ><a href="#home">BACK TO TOP ↑</a>
+        </div>
+        <small>© 2026 MUHAMMAD AHMED</small>
+      </div>
+    </footer>
+
+    <div
+      class="modal fade"
+      id="projectModal"
+      tabindex="-1"
+      aria-labelledby="projectModalTitle"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <p class="eyebrow mb-0">PROJECT DETAILS</p>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <h2 id="projectModalTitle" class="modal-title"></h2>
+            <p id="projectModalDescription" class="body-copy"></p>
+          </div>
+          <div class="modal-footer">
+            <a
+              class="btn btn-lime"
+              id="modalProjectLink"
+              href="#"
+              target="_blank"
+              rel="noopener"
+              >Open full project ↗</a
+            ><button
+              type="button"
+              class="btn btn-outline-dark"
+              data-bs-dismiss="modal"
+            >
+              Close
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- jQuery powers the page interactions. Bootstrap bundle powers navbar, carousel and modal. -->
+  </body>
+</html>
