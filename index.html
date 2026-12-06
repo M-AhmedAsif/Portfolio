@@ -18,6 +18,14 @@
       crossorigin="anonymous"
     />
     <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
     <script
       src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"
       integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p"
@@ -37,8 +45,8 @@
     ></script>
     <script src="app.js"></script>
     <script src="jquery.js"></script>
-  </head>
 
+  </head>
   <body>
     <nav
       class="navbar navbar-expand-lg site-nav sticky-top"
@@ -291,7 +299,7 @@
               <h2 class="section-title">Made to be <em>useful.</em></h2>
             </div>
             <p class="col-md-4 body-copy mb-md-2">
-              Two website projects, each designed around a different kind of
+              Three website projects, each designed around a different kind of
               visitor.
             </p>
           </div>
@@ -305,23 +313,27 @@
               class="btn filter-btn active"
               data-filter="all"
             >
-              All projects <span>02</span>
+              All projects <span>03</span>
             </button>
             <button type="button" class="btn filter-btn" data-filter="business">
               Restaurant
+            </button>
+            <button type="button" class="btn filter-btn" data-filter="cafe">
+              Cafe
             </button>
             <button type="button" class="btn filter-btn" data-filter="travel">
               Travel
             </button>
           </div>
           <div class="row g-4 mt-1" id="projectGrid">
-            <article class="col-md-6 project-item" data-category="business">
+            <article
+              class="col-md-6 col-lg-4 project-item"
+              data-category="business"
+            >
               <div class="card project-card h-100">
                 <a
                   class="project-preview preview-spice"
                   href="projects/spice/home.html"
-                  target="_blank"
-                  rel="noopener"
                   aria-label="Open Spice and Savor website"
                 >
                   <div class="mock-browser">
@@ -353,11 +365,7 @@
                     <span>HTML</span><span>CSS</span><span>JavaScript</span>
                   </div>
                   <div class="project-actions">
-                    <a
-                      class="btn btn-lime"
-                      href="projects/spice/home.html"
-                      target="_blank"
-                      rel="noopener"
+                    <a class="btn btn-lime" href="projects/spice/home.html"
                       >Open project <span>↗</span></a
                     ><button
                       class="btn btn-detail"
@@ -373,13 +381,14 @@
                 </div>
               </div>
             </article>
-            <article class="col-md-6 project-item" data-category="travel">
+            <article
+              class="col-md-6 col-lg-4 project-item"
+              data-category="travel"
+            >
               <div class="card project-card h-100">
                 <a
                   class="project-preview preview-wanderly"
                   href="projects/wanderly/home.html"
-                  target="_blank"
-                  rel="noopener"
                   aria-label="Open Wanderly website"
                 >
                   <div class="mock-browser">
@@ -412,11 +421,7 @@
                     <span>HTML</span><span>CSS</span><span>JavaScript</span>
                   </div>
                   <div class="project-actions">
-                    <a
-                      class="btn btn-lime"
-                      href="projects/wanderly/home.html"
-                      target="_blank"
-                      rel="noopener"
+                    <a class="btn btn-lime" href="projects/wanderly/home.html"
                       >Open project <span>↗</span></a
                     ><button
                       class="btn btn-detail"
@@ -425,6 +430,61 @@
                       data-bs-target="#projectModal"
                       data-title="Wanderly"
                       data-description="A travel website with home, destination, package, contact, login and sign-up pages. Built with HTML, CSS and JavaScript."
+                    >
+                      Details
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <article
+              class="col-md-6 col-lg-4 project-item"
+              data-category="cafe"
+            >
+              <div class="card project-card h-100">
+                <a
+                  class="project-preview preview-cozy"
+                  href="projects/cozy-cup/home.html"
+                  aria-label="Open The Cozy Cup cafe website"
+                >
+                  <div class="mock-browser">
+                    <div class="mock-browser-bar">
+                      <i></i><i></i><i></i><span>the cozy cup</span>
+                    </div>
+                    <div class="mock-cozy">
+                      <span>FRESH COFFEE · WARM MOMENTS</span
+                      ><strong>Your cozy corner<br />in the city.</strong
+                      ><b class="mock-cup"><i></i></b
+                      ><small>ORDER YOUR FAVORITES ↗</small>
+                    </div>
+                  </div>
+                  <span class="preview-open">OPEN WEBSITE ↗</span>
+                </a>
+                <div class="card-body project-body">
+                  <div class="d-flex justify-content-between align-items-start">
+                    <div>
+                      <p class="project-category">CAFE · WEBSITE</p>
+                      <h3 class="card-title">The Cozy Cup</h3>
+                    </div>
+                    <span class="project-number">03</span>
+                  </div>
+                  <p class="card-text">
+                    A cozy cafe website with menu favorites, about, ordering,
+                    contact and account pages.
+                  </p>
+                  <div class="tech-tags">
+                    <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                  </div>
+                  <div class="project-actions">
+                    <a class="btn btn-lime" href="projects/cozy-cup/home.html"
+                      >Open project <span>↗</span></a
+                    ><button
+                      class="btn btn-detail"
+                      type="button"
+                      data-bs-toggle="modal"
+                      data-bs-target="#projectModal"
+                      data-title="The Cozy Cup"
+                      data-description="A cafe website with home, about, order, contact, login and sign-up pages. Built with HTML, CSS and JavaScript."
                     >
                       Details
                     </button>
@@ -661,15 +721,15 @@
                 ><i>◎</i>
               </div>
               <p class="blog-meta">PROJECT NOTES <span>5 MIN</span></p>
-              <h3>Two projects, two different journeys</h3>
+              <h3>Three projects, different journeys</h3>
               <p class="body-copy">
-                A restaurant site and a travel site need different content, pace
-                and calls to action.
+                Restaurant, travel and cafe sites each need content shaped for
+                their visitors.
               </p>
               <button
                 class="blog-read"
-                data-title="Two projects, two different journeys"
-                data-text="Spice & Savor is about helping someone explore a restaurant and its menu. Wanderly invites someone to discover destinations and packages. Each project has a different visitor journey, so the layout and language should support that goal."
+                data-title="Three projects, different journeys"
+                data-text="Spice & Savor and The Cozy Cup help visitors explore food and ordering. Wanderly helps visitors discover destinations and packages. Each project has its own visitor journey, so the layout and language should support that goal."
               >
                 Read note <span>↗</span>
               </button>
@@ -902,12 +962,7 @@
             <p id="projectModalDescription" class="body-copy"></p>
           </div>
           <div class="modal-footer">
-            <a
-              class="btn btn-lime"
-              id="modalProjectLink"
-              href="#"
-              target="_blank"
-              rel="noopener"
+            <a class="btn btn-lime" id="modalProjectLink" href="#"
               >Open full project ↗</a
             ><button
               type="button"
@@ -922,5 +977,12 @@
     </div>
 
     <!-- jQuery powers the page interactions. Bootstrap bundle powers navbar, carousel and modal. -->
+    <script src="https://code.jquery.com/jquery-3.8.0.min.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IE0B0hGzo9y5Bp9mYanr8Bu"
+      crossorigin="anonymous"
+    ></script>
+    <script src="app.js"></script>
   </body>
 </html>

@@ -45,6 +45,7 @@ $(function () {
   const projectRoutes = {
     "Spice & Savor": "projects/spice/home.html",
     Wanderly: "projects/wanderly/home.html",
+    "The Cozy Cup": "projects/cozy-cup/home.html",
   };
   $("[data-bs-target='#projectModal']").on("click", function () {
     const title = $(this).data("title");
