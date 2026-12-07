@@ -43,9 +43,11 @@ $(function () {
 
   // Fill and open the Bootstrap modal for project detail buttons.
   const projectRoutes = {
-    "Spice & Savor": "projects/spice/home.html",
-    Wanderly: "projects/wanderly/home.html",
-    "The Cozy Cup": "projects/cozy-cup/home.html",
+    "Spice & Savor": "project/Spice%20Savor%20Resturant%20Website/home.html",
+
+    Wanderly: "project/Wanderly%20Travel%20Website/home.html",
+
+    "The Cozy Cup": "project/The%20Cozy%20Cup/home.html",
   };
   $("[data-bs-target='#projectModal']").on("click", function () {
     const title = $(this).data("title");
